@@ -1,0 +1,33 @@
+Cakradana KPU Campaign-Finance Filings
+======================================
+
+The underlying documents are campaign-finance reports (LADK, LPSDK, LPPDK)
+published by the Komisi Pemilihan Umum (KPU) of the Republic of Indonesia on
+its public regional websites. They are public information under Indonesian law
+(UU No. 14/2008 on Public Information Disclosure), and their legal status is
+unchanged by their appearance here.
+
+This repository redistributes DERIVED material: page renders, extracted text,
+and machine-generated annotations. That derived material is released for
+research and public-interest use, on these terms:
+
+1. Attribution. Cite this dataset and name KPU as the source of the underlying
+   filings.
+
+2. No re-identification. Do not attempt to recover, infer or reconstruct any
+   personal identifier that was removed, and do not combine this dataset with
+   other sources for the purpose of identifying private individuals beyond what
+   the filings themselves disclose.
+
+3. No unlawful use. Do not use this dataset for harassment, profiling of private
+   individuals, or any purpose prohibited by Indonesian law.
+
+4. Redistribution. Redistribute only under these same terms, and only with
+   REDACTION.md attached.
+
+5. No warranty. Provided as is. See REDACTION.md for the limits of the
+   redaction process. The authors accept no liability arising from use of this
+   data.
+
+Personal data removed from this release is documented in REDACTION.md. If you
+believe personal data remains, contact contact@cakradana.faizath.com.
