@@ -117,11 +117,11 @@ host level measures memorisation rather than generalisation.
 ```python
 from datasets import load_dataset
 
-ocr = load_dataset("cakradana-app/cakradana-kpu-filings-18k-pages", "ocr")
+ocr = load_dataset("cakradana-app/cakradana-kpu-filings-14k-pages", "ocr")
 # columns: __key__, jpg (PIL.Image), txt (str), json (dict)
 
-pairs = load_dataset("cakradana-app/cakradana-kpu-filings-18k-pages", "extraction")
-labels = load_dataset("cakradana-app/cakradana-kpu-filings-18k-pages", "teacher_labels")
+pairs = load_dataset("cakradana-app/cakradana-kpu-filings-14k-pages", "extraction")
+labels = load_dataset("cakradana-app/cakradana-kpu-filings-14k-pages", "teacher_labels")
 ```
 
 `eval_scan` carries **no** `.txt` — that is what put those pages there. Join to

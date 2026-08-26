@@ -6,7 +6,7 @@
 
 from datasets import load_dataset
 
-REPO = "cakradana-app/cakradana-kpu-filings-18k-pages"
+REPO = "cakradana-app/cakradana-kpu-filings-14k-pages"
 
 
 def ocr_pages():
