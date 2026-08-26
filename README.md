@@ -43,6 +43,8 @@ configs:
 
 <div align="center">
 
+<img src="assets/logo.png" alt="Cakradana" width="420">
+
 > **Indonesian election campaign-finance filings, for document OCR and structured extraction**
 
 ![TrackAML 2.0 Winner](https://img.shields.io/badge/TrackAML%202.0-3rd%20Winner%20Open%20Sector-brightgreen?style=for-the-badge)
